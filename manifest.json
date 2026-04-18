@@ -1,0 +1,20 @@
+{
+  "vendor": "vtex",
+  "name": "services-inventory",
+  "version": "0.0.1",
+  "title": "Services Inventory",
+  "description": "Servicio Node.js",
+  "builders": {
+    "node": "6.x"
+  },
+  "policies": [
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "api.vtexcommercestable.com.br",
+        "path": "/api/logistics/*"
+      }
+    }
+  ],
+  "dependencies": {}
+}

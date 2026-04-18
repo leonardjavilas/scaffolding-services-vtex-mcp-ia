@@ -1,0 +1,13 @@
+{
+  "memory": 256,
+  "timeout": 10,
+  "minReplicas": 1,
+  "maxReplicas": 2,
+  "workers": 1,
+  "routes": {
+    "inventory": {
+      "path": "/inventory/:skuId/warehouse/:warehouseId"
+    }
+  },
+  "events": {}
+}
