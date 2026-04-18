@@ -1,4 +1,4 @@
-# Services Stock
+# Services Inventory
 
 Servicio Node.js para VTEX IO - Inventario
 
